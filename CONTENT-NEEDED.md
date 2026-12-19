@@ -38,4 +38,4 @@ Still open: enrolment number, LLM institution and year, confirmation of the Jaba
 - [ ] Professional photograph: `assets/images/adesh-rawat-portrait.jpg`
 - [ ] Photograph of his chambers: `assets/images/chambers.jpg`
 - [ ] LinkedIn URL (`links.linkedin`)
-- [ ] Live domain name, to replace `[[DOMAIN]]` in the canonical tags, robots.txt and sitemap.xml
+- [ ] Custom domain (optional). Canonical tags, robots.txt and sitemap.xml currently use https://adeshrawat.vercel.app; update them if the domain changes
