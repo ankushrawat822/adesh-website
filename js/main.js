@@ -357,9 +357,8 @@
       ok.push(setErr("name", f.name.value.trim().length < 2 ? "Please enter your full name." : ""));
       ok.push(setErr("phone", validPhone(f.phone.value) ? "" :
         "Please enter a valid 10-digit mobile number, for example 98765 43210."));
-      ok.push(setErr("matter", f.matter.value.trim().length < 10 ?
-        "Please describe the matter in a few words (at least 10 characters)." :
-        (f.matter.value.length > MAX ? "Please keep the description within " + MAX + " characters." : "")));
+      ok.push(setErr("matter", f.matter.value.length > MAX ?
+        "Please keep the description within " + MAX + " characters." : ""));
       ok.push(setErr("consent", f.consent.checked ? "" : "Please confirm this to continue."));
       return ok.every(Boolean);
     }
@@ -385,7 +384,7 @@
         phone: normalisePhone(f.phone.value),
         area: AREAS[f.area.value] || AREAS.other,
         language: f.lang.value,
-        matter: f.matter.value.trim()
+        matter: f.matter.value.trim() || "Not provided"
       });
       var w = window.open(url, "_blank");
       if (w) { try { w.opener = null; } catch (err) { /* ignore */ } }

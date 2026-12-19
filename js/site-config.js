@@ -3,7 +3,7 @@ window.SITE = {
   name: "Adesh Rawat",
   designation: "Advocate",
   city: "Indore, Madhya Pradesh",
-  whatsapp: "91XXXXXXXXXX",          // [[PLACEHOLDER]] country code + number, no "+" or spaces
+  whatsapp: "917694040494",          // country code + number, no "+" or spaces
   phone: "+91 XXXXX XXXXX",          // [[PLACEHOLDER]]
   email: "",                          // [[PLACEHOLDER]]
   address: "",                        // [[PLACEHOLDER]]
