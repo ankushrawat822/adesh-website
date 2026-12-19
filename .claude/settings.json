@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(**)",
+      "Edit(**)",
+      "Write(**)",
+      "Bash(ls:*)",
+      "Bash(mkdir:*)",
+      "Bash(python3 -m http.server:*)",
+      "Bash(npx serve:*)"
+    ],
+    "deny": [
+      "Bash(rm -rf:*)"
+    ]
+  }
+}
